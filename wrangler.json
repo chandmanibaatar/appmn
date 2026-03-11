@@ -1,0 +1,16 @@
+{
+	"compatibility_date": "2025-10-08",
+	"main": "src/index.ts",
+	"name": "appmn",
+	"upload_source_maps": true,
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_id": "22a76a98-2472-4844-bd40-1f966929c36c",
+			"database_name": "app-platform"
+		}
+	],
+	"observability": {
+		"enabled": true
+	}
+}
